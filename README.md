@@ -5,7 +5,7 @@ Führungsausbildung und für die Planung der Ausbildungsdienste. Hier liegen **n
 
 | Programm | Wofür | Download |
 |---|---|---|
-| **OWBN – Einsatztracker Ortung** | Lagedarstellung im Einsatz mit Meshtastic-Trackern | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=tracker) |
+| **OWBN – Einsatztracker Ortung** | Lagedarstellung im Einsatz mit Meshtastic-Trackern | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Einsatztracker) |
 | **OWBN – Zugtrupp-Planspiel** | Führungsübung für den Zugtrupp eines Technischen Zuges | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=planspiel) |
 | **OWBN – Dienstplaner** | Samstagsdienste der Fachgruppe Ortung planen | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=dienstplaner) |
 

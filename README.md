@@ -8,6 +8,8 @@ aus der Fachgruppe Ortung des THW-Ortsverbands Wiesbaden</p>
 Drei Windows-Programme – für den Einsatz, für die Führungsausbildung und für die Planung der Ausbildungsdienste.
 Hier liegen **nur die Installer**, kein Quellcode.
 
+**Deutsch und Englisch:** Alle drei Programme gibt es mit deutscher und englischer Oberfläche – umschalten über **Ansicht → „Sprache / Language“**. *All three programs are also available in English: View → “Sprache / Language”.*
+
 | | Programm | Wofür | Download |
 |---|---|---|---|
 | <img src="bilder/track.png" width="40" alt=""> | **Volunexa Track** | Lagedarstellung im Einsatz mit Meshtastic-Trackern | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Track) |
@@ -33,7 +35,8 @@ live auf einer Offline-Karte.
 - Einsatzprotokoll und Einsatzbericht als PDF, Datensicherung auf USB-Stick
 - Trainingsmodus mit simulierten Trupps – der Ausbilder steuert die Übung vom Tablet aus und wertet sie aus
 - Lagekarte für Tablets im WLAN, Internet-Brücke (MQTT) für Trupps außerhalb der Funkreichweite
-- Darstellung hell oder dunkel, Bedienungs- und Ausbilder-Anleitung als PDF im Programm
+- Darstellung hell oder dunkel (auch Karte und WLAN-Lagekarte), Fenstergrößen werden gemerkt
+- Oberfläche Deutsch oder Englisch, Bedienungs- und Ausbilder-Anleitung als PDF im Programm (Deutsch)
 
 **Benötigt:** Meshtastic-Geräte (z. B. per USB am Laptop). Ohne Geräte läuft der Trainingsmodus.
 
@@ -50,6 +53,7 @@ Einheiten vom Tablet aus ein.
 - Ausbilder-Tablet im WLAN: Fall steuern, Ereignisse einspielen, Einheiten stören, Notizen
 - Auswertung mit Ampeln, Musterlösung, Zeitraffer und Auswertungsbogen als PDF
 - Tutorial mit kurzen Videos, Bedienungs- und Ausbilder-Anleitung als PDF, Darstellung hell oder dunkel
+- Oberfläche Deutsch oder Englisch – inklusive aller Fälle, Tutorial-Texte und Ausbilder-Tablet
 
 ## <img src="bilder/academy.png" width="28" alt=""> Volunexa Academy
 
@@ -64,6 +68,7 @@ Curriculum zum fertigen Dienstplan.
 - Dienstplan als PDF, nach dem Dienst eine kurze Zusammenfassung zum Kopieren
 - Gemeinsam planen: alles exportieren und beim anderen importieren
 - Darstellung hell oder dunkel, Bedienungsanleitung als PDF im Programm
+- Oberfläche Deutsch oder Englisch (eigene Einträge und das Curriculum bleiben, wie sie sind)
 
 **Wichtig:** Das Curriculum ist THW-intern und **nicht** im Programm enthalten – jeder liest es bei sich selbst ein.
 

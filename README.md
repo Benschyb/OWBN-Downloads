@@ -2,19 +2,21 @@
 
 <h1 align="center">Volunexa</h1>
 
-<p align="center"><b>Programme für Einsatz, Führungsausbildung und Dienstplanung im Ehrenamt</b><br>
+<p align="center"><b>Programme für Einsatz, Führungsausbildung, Dienstplanung und Nachwuchswerbung im Ehrenamt</b><br>
 aus der Fachgruppe Ortung des THW-Ortsverbands Wiesbaden</p>
 
-Drei Windows-Programme – für den Einsatz, für die Führungsausbildung und für die Planung der Ausbildungsdienste.
+Vier Windows-Programme – für den Einsatz, für die Führungsausbildung, für die Planung der Ausbildungsdienste und als
+Mitmach-Station für Besucher.
 Hier liegen **nur die Installer**, kein Quellcode.
 
-**Deutsch und Englisch:** Alle drei Programme gibt es mit deutscher und englischer Oberfläche – umschalten über **Ansicht → „Sprache / Language“**. *All three programs are also available in English: View → “Sprache / Language”.*
+**Deutsch und Englisch:** Alle Programme gibt es mit deutscher und englischer Oberfläche – umschalten über **Ansicht → „Sprache / Language“** (Discover: Schalter DE/EN auf dem Startbildschirm). *All programs are also available in English.*
 
 | | Programm | Wofür | Download |
 |---|---|---|---|
 | <img src="bilder/track.png" width="40" alt=""> | **Volunexa Track** | Lagedarstellung im Einsatz mit Meshtastic-Trackern | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Track) |
 | <img src="bilder/command-trainer.png" width="40" alt=""> | **Volunexa Command Trainer** | Planspiel: Führungsübung für den Zugtrupp eines Technischen Zuges | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Command) |
 | <img src="bilder/academy.png" width="40" alt=""> | **Volunexa Academy** | Ausbildungsdienste der Fachgruppe Ortung planen | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Academy) |
+| <img src="bilder/discover.png" width="40" alt=""> | **Volunexa Discover** | Mitmach-Station für Besucher: Ortung zum Ausprobieren | [Neueste Version](https://github.com/Benschyb/OWBN-Downloads/releases?q=Discover) |
 
 Alle Downloads: **[Releases](https://github.com/Benschyb/OWBN-Downloads/releases)** – je Programm steht dort immer nur
 die neueste Version, mit dem ganzen Versionsverlauf.
@@ -72,6 +74,23 @@ Curriculum zum fertigen Dienstplan.
 
 **Wichtig:** Das Curriculum ist THW-intern und **nicht** im Programm enthalten – jeder liest es bei sich selbst ein.
 
+## <img src="bilder/discover.png" width="28" alt=""> Volunexa Discover
+
+Mitmach-Station für Tag der offenen Tür, Messen und Nachwuchswerbung: Besucher probieren in zwei bis drei Minuten
+aus, wie die Fachgruppe Ortung Verschüttete findet – am Laptop, gern mit großem Bildschirm daneben.
+
+- **Wärmebildkamera:** die warme Stelle im dunklen Trümmerfeld finden – mit Täuschungen wie Leitungen oder Jacken
+- **Geophon:** vier Sensoren auf die Trümmer legen, hineinhorchen und das Klopfen orten
+- **Searchcam:** eine Kamera in Hohlräume schieben, umsehen und die Person entdecken
+- **Metalldetektor:** die Spule über eine Strecke pendeln und verlorene Sachen ausgraben
+- Drei Schwierigkeitsstufen, Sterne, Auflösung am Ende und eine Bestenliste nur mit Spitznamen
+- **Quietscheenten-Modus** für Kinder: Statt einer Person wird eine Ente gesucht, beim Metalldetektor ein Schatz
+- Betreuer-Menü (Strg + Umschalt + B) mit PIN, Stationsauswahl, Rundenzeit und QR-Code zum eigenen Ortsverband
+- Anleitung für das Standpersonal als PDF im Programm
+
+**Benötigt:** Laptop mit Maus (für Searchcam und Metalldetektor am besten mit Mausrad), Kopfhörer oder Lautsprecher
+für Geophon und Metalldetektor. Kein Internet nötig.
+
 ---
 
 ## Installation
@@ -88,16 +107,18 @@ Curriculum zum fertigen Dienstplan.
 
 ## Updates
 
-Alle drei Programme suchen beim Start höchstens einmal am Tag still nach einer neuen Version und zeigen dann unten
-rechts einen Hinweis. Von Hand: **Hilfe → Nach Updates suchen …**. Nach einem Update erscheint einmal „Was ist
+Track, Command Trainer und Academy suchen beim Start höchstens einmal am Tag still nach einer neuen Version und
+zeigen dann unten rechts einen Hinweis. Von Hand: **Hilfe → Nach Updates suchen …**. Bei Discover geht das über das
+Betreuer-Menü, damit Besucher nichts davon sehen. Nach einem Update erscheint einmal „Was ist
 neu“.
 
 ## Daten und Datenschutz
 
-- Alle Daten bleiben auf dem eigenen Rechner (Ordner `Volunexa-Track`, `Volunexa-Command-Trainer` und
-  `Volunexa-Academy` im Benutzerverzeichnis) und werden nirgendwohin gesendet.
+- Alle Daten bleiben auf dem eigenen Rechner (Ordner `Volunexa-Track`, `Volunexa-Command-Trainer`,
+  `Volunexa-Academy` und `Volunexa-Discover` im Benutzerverzeichnis) und werden nirgendwohin gesendet.
 - Die Update-Prüfung fragt nur die öffentliche Versionsliste dieser Seite ab – ohne persönliche Daten.
 - Volunexa Academy führt bewusst keinen Ausbildungsstand einzelner Helfer.
+- Volunexa Discover speichert nur freiwillige Spitznamen in der Bestenliste; das Standpersonal löscht sie per Knopf.
 
 ---
 
